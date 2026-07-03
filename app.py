@@ -23,7 +23,7 @@ rainfall = st.number_input("Rainfall", value=0.0)
 
 farmer_name = st.text_input("Farmer Name")
 
-# Predict Button
+# Predict Button                                                                                                                                                                                     
 if st.button("Recommend Crop"):
 
     data = [[
